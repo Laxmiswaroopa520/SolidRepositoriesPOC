@@ -1,0 +1,14 @@
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\LiskovSubstit\bin\Debug\net8.0\LiskovSubstitutionPrinciple.exe
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\LiskovSubstit\bin\Debug\net8.0\LiskovSubstitutionPrinciple.deps.json
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\LiskovSubstit\bin\Debug\net8.0\LiskovSubstitutionPrinciple.runtimeconfig.json
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\LiskovSubstit\bin\Debug\net8.0\LiskovSubstitutionPrinciple.dll
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\LiskovSubstit\bin\Debug\net8.0\LiskovSubstitutionPrinciple.pdb
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\LiskovSubstit\obj\Debug\net8.0\LiskovSubstitutionPrinciple.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\LiskovSubstit\obj\Debug\net8.0\LiskovSubstitutionPrinciple.AssemblyInfoInputs.cache
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\LiskovSubstit\obj\Debug\net8.0\LiskovSubstitutionPrinciple.AssemblyInfo.cs
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\LiskovSubstit\obj\Debug\net8.0\LiskovSubstitutionPrinciple.csproj.CoreCompileInputs.cache
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\LiskovSubstit\obj\Debug\net8.0\LiskovSubstitutionPrinciple.dll
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\LiskovSubstit\obj\Debug\net8.0\refint\LiskovSubstitutionPrinciple.dll
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\LiskovSubstit\obj\Debug\net8.0\LiskovSubstitutionPrinciple.pdb
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\LiskovSubstit\obj\Debug\net8.0\LiskovSubstitutionPrinciple.genruntimeconfig.cache
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\LiskovSubstit\obj\Debug\net8.0\ref\LiskovSubstitutionPrinciple.dll

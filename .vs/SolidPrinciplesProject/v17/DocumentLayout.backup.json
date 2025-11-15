@@ -1,0 +1,477 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3BF79A87-784C-408E-4524-AF9E95B3BEC2}|SolidPrinciplesProject\\SolidPrinciplesProject.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\solidprinciplesproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BF79A87-784C-408E-4524-AF9E95B3BEC2}|SolidPrinciplesProject\\SolidPrinciplesProject.csproj|solutionrelative:solidprinciplesproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BF79A87-784C-408E-4524-AF9E95B3BEC2}|SolidPrinciplesProject\\SolidPrinciplesProject.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\solidprinciplesproject\\dip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BF79A87-784C-408E-4524-AF9E95B3BEC2}|SolidPrinciplesProject\\SolidPrinciplesProject.csproj|solutionrelative:solidprinciplesproject\\dip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BF79A87-784C-408E-4524-AF9E95B3BEC2}|SolidPrinciplesProject\\SolidPrinciplesProject.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\solidprinciplesproject\\ocp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BF79A87-784C-408E-4524-AF9E95B3BEC2}|SolidPrinciplesProject\\SolidPrinciplesProject.csproj|solutionrelative:solidprinciplesproject\\ocp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BF79A87-784C-408E-4524-AF9E95B3BEC2}|SolidPrinciplesProject\\SolidPrinciplesProject.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\solidprinciplesproject\\lsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BF79A87-784C-408E-4524-AF9E95B3BEC2}|SolidPrinciplesProject\\SolidPrinciplesProject.csproj|solutionrelative:solidprinciplesproject\\lsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BF79A87-784C-408E-4524-AF9E95B3BEC2}|SolidPrinciplesProject\\SolidPrinciplesProject.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\solidprinciplesproject\\srp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BF79A87-784C-408E-4524-AF9E95B3BEC2}|SolidPrinciplesProject\\SolidPrinciplesProject.csproj|solutionrelative:solidprinciplesproject\\srp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BF79A87-784C-408E-4524-AF9E95B3BEC2}|SolidPrinciplesProject\\SolidPrinciplesProject.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\solidprinciplesproject\\isp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BF79A87-784C-408E-4524-AF9E95B3BEC2}|SolidPrinciplesProject\\SolidPrinciplesProject.csproj|solutionrelative:solidprinciplesproject\\isp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA78C1EA-AB8F-4A28-8E1F-0BB401C3AEC2}|SingleResponsibilityPrinciple\\SingleResponsibilityPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\singleresponsibilityprinciple\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA78C1EA-AB8F-4A28-8E1F-0BB401C3AEC2}|SingleResponsibilityPrinciple\\SingleResponsibilityPrinciple.csproj|solutionrelative:singleresponsibilityprinciple\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1102F5-5E72-4C89-B630-D215634C975E}|LiskovSubstit\\LiskovSubstitutionPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\liskovsubstit\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1102F5-5E72-4C89-B630-D215634C975E}|LiskovSubstit\\LiskovSubstitutionPrinciple.csproj|solutionrelative:liskovsubstit\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B0E2B91-FC1B-44CB-AC8C-897ADA98208C}|OpenClosedPrinciple\\OpenClosedPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\openclosedprinciple\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B0E2B91-FC1B-44CB-AC8C-897ADA98208C}|OpenClosedPrinciple\\OpenClosedPrinciple.csproj|solutionrelative:openclosedprinciple\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C5677F7-E60C-4247-99B9-FEF5ABC71AA0}|BadDependencyInversionPrincipleExample\\BadDependencyInversionPrincipleExample.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\baddependencyinversionprincipleexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C5677F7-E60C-4247-99B9-FEF5ABC71AA0}|BadDependencyInversionPrincipleExample\\BadDependencyInversionPrincipleExample.csproj|solutionrelative:baddependencyinversionprincipleexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E145634-27D2-4CEB-85A3-238385007B6C}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\dependencyinversionprinciple\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E145634-27D2-4CEB-85A3-238385007B6C}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|solutionrelative:dependencyinversionprinciple\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E145634-27D2-4CEB-85A3-238385007B6C}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\dependencyinversionprinciple\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E145634-27D2-4CEB-85A3-238385007B6C}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|solutionrelative:dependencyinversionprinciple\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E145634-27D2-4CEB-85A3-238385007B6C}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\dependencyinversionprinciple\\interfaceandmessageclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E145634-27D2-4CEB-85A3-238385007B6C}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|solutionrelative:dependencyinversionprinciple\\interfaceandmessageclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F914E3A-04E0-4E40-8794-F73E52A94628}|InterfaceSegregationPrinciple\\InterfaceSegregationPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\interfacesegregationprinciple\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F914E3A-04E0-4E40-8794-F73E52A94628}|InterfaceSegregationPrinciple\\InterfaceSegregationPrinciple.csproj|solutionrelative:interfacesegregationprinciple\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F914E3A-04E0-4E40-8794-F73E52A94628}|InterfaceSegregationPrinciple\\InterfaceSegregationPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\interfacesegregationprinciple\\allclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F914E3A-04E0-4E40-8794-F73E52A94628}|InterfaceSegregationPrinciple\\InterfaceSegregationPrinciple.csproj|solutionrelative:interfacesegregationprinciple\\allclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F914E3A-04E0-4E40-8794-F73E52A94628}|InterfaceSegregationPrinciple\\InterfaceSegregationPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\interfacesegregationprinciple\\allthreeinterfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F914E3A-04E0-4E40-8794-F73E52A94628}|InterfaceSegregationPrinciple\\InterfaceSegregationPrinciple.csproj|solutionrelative:interfacesegregationprinciple\\allthreeinterfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA78C1EA-AB8F-4A28-8E1F-0BB401C3AEC2}|SingleResponsibilityPrinciple\\SingleResponsibilityPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\singleresponsibilityprinciple\\orderprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA78C1EA-AB8F-4A28-8E1F-0BB401C3AEC2}|SingleResponsibilityPrinciple\\SingleResponsibilityPrinciple.csproj|solutionrelative:singleresponsibilityprinciple\\orderprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1102F5-5E72-4C89-B630-D215634C975E}|LiskovSubstit\\LiskovSubstitutionPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\liskovsubstit\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1102F5-5E72-4C89-B630-D215634C975E}|LiskovSubstit\\LiskovSubstitutionPrinciple.csproj|solutionrelative:liskovsubstit\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA78C1EA-AB8F-4A28-8E1F-0BB401C3AEC2}|SingleResponsibilityPrinciple\\SingleResponsibilityPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\singleresponsibilityprinciple\\ordercalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA78C1EA-AB8F-4A28-8E1F-0BB401C3AEC2}|SingleResponsibilityPrinciple\\SingleResponsibilityPrinciple.csproj|solutionrelative:singleresponsibilityprinciple\\ordercalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA78C1EA-AB8F-4A28-8E1F-0BB401C3AEC2}|SingleResponsibilityPrinciple\\SingleResponsibilityPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\singleresponsibilityprinciple\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA78C1EA-AB8F-4A28-8E1F-0BB401C3AEC2}|SingleResponsibilityPrinciple\\SingleResponsibilityPrinciple.csproj|solutionrelative:singleresponsibilityprinciple\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA78C1EA-AB8F-4A28-8E1F-0BB401C3AEC2}|SingleResponsibilityPrinciple\\SingleResponsibilityPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\singleresponsibilityprinciple\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA78C1EA-AB8F-4A28-8E1F-0BB401C3AEC2}|SingleResponsibilityPrinciple\\SingleResponsibilityPrinciple.csproj|solutionrelative:singleresponsibilityprinciple\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1102F5-5E72-4C89-B630-D215634C975E}|LiskovSubstit\\LiskovSubstitutionPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\liskovsubstit\\allclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1102F5-5E72-4C89-B630-D215634C975E}|LiskovSubstit\\LiskovSubstitutionPrinciple.csproj|solutionrelative:liskovsubstit\\allclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B0E2B91-FC1B-44CB-AC8C-897ADA98208C}|OpenClosedPrinciple\\OpenClosedPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\openclosedprinciple\\openclosedprinciple.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7B0E2B91-FC1B-44CB-AC8C-897ADA98208C}|OpenClosedPrinciple\\OpenClosedPrinciple.csproj|solutionrelative:openclosedprinciple\\openclosedprinciple.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B0E2B91-FC1B-44CB-AC8C-897ADA98208C}|OpenClosedPrinciple\\OpenClosedPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\openclosedprinciple\\discountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B0E2B91-FC1B-44CB-AC8C-897ADA98208C}|OpenClosedPrinciple\\OpenClosedPrinciple.csproj|solutionrelative:openclosedprinciple\\discountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B0E2B91-FC1B-44CB-AC8C-897ADA98208C}|OpenClosedPrinciple\\OpenClosedPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\openclosedprinciple\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B0E2B91-FC1B-44CB-AC8C-897ADA98208C}|OpenClosedPrinciple\\OpenClosedPrinciple.csproj|solutionrelative:openclosedprinciple\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA78C1EA-AB8F-4A28-8E1F-0BB401C3AEC2}|SingleResponsibilityPrinciple\\SingleResponsibilityPrinciple.csproj|c:\\users\\laxmi bandaru\\source\\repos\\solidprinciplesproject\\singleresponsibilityprinciple\\singleresponsibilityprinciple.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{CA78C1EA-AB8F-4A28-8E1F-0BB401C3AEC2}|SingleResponsibilityPrinciple\\SingleResponsibilityPrinciple.csproj|solutionrelative:singleresponsibilityprinciple\\singleresponsibilityprinciple.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 39,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 361,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DIP.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SolidPrinciplesProject\\DIP.cs",
+              "RelativeDocumentMoniker": "SolidPrinciplesProject\\DIP.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SolidPrinciplesProject\\DIP.cs",
+              "RelativeToolTip": "SolidPrinciplesProject\\DIP.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:32:28.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ISP.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SolidPrinciplesProject\\ISP.cs",
+              "RelativeDocumentMoniker": "SolidPrinciplesProject\\ISP.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SolidPrinciplesProject\\ISP.cs",
+              "RelativeToolTip": "SolidPrinciplesProject\\ISP.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:31:25.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LSP.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SolidPrinciplesProject\\LSP.cs",
+              "RelativeDocumentMoniker": "SolidPrinciplesProject\\LSP.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SolidPrinciplesProject\\LSP.cs",
+              "RelativeToolTip": "SolidPrinciplesProject\\LSP.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:22:25.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OCP.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SolidPrinciplesProject\\OCP.cs",
+              "RelativeDocumentMoniker": "SolidPrinciplesProject\\OCP.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SolidPrinciplesProject\\OCP.cs",
+              "RelativeToolTip": "SolidPrinciplesProject\\OCP.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:19:26.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SRP.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SolidPrinciplesProject\\SRP.cs",
+              "RelativeDocumentMoniker": "SolidPrinciplesProject\\SRP.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SolidPrinciplesProject\\SRP.cs",
+              "RelativeToolTip": "SolidPrinciplesProject\\SRP.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwBsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:18:20.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SolidPrinciplesProject\\Program.cs",
+              "RelativeDocumentMoniker": "SolidPrinciplesProject\\Program.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SolidPrinciplesProject\\Program.cs",
+              "RelativeToolTip": "SolidPrinciplesProject\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:14:55.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\BadDependencyInversionPrincipleExample\\Program.cs",
+              "RelativeDocumentMoniker": "BadDependencyInversionPrincipleExample\\Program.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\BadDependencyInversionPrincipleExample\\Program.cs",
+              "RelativeToolTip": "BadDependencyInversionPrincipleExample\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:05:01.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\DependencyInversionPrinciple\\OrderService.cs",
+              "RelativeDocumentMoniker": "DependencyInversionPrinciple\\OrderService.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\DependencyInversionPrinciple\\OrderService.cs",
+              "RelativeToolTip": "DependencyInversionPrinciple\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:41:03.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InterfaceAndMessageClasses.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\DependencyInversionPrinciple\\InterfaceAndMessageClasses.cs",
+              "RelativeDocumentMoniker": "DependencyInversionPrinciple\\InterfaceAndMessageClasses.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\DependencyInversionPrinciple\\InterfaceAndMessageClasses.cs",
+              "RelativeToolTip": "DependencyInversionPrinciple\\InterfaceAndMessageClasses.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:36:51.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\DependencyInversionPrinciple\\Program.cs",
+              "RelativeDocumentMoniker": "DependencyInversionPrinciple\\Program.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\DependencyInversionPrinciple\\Program.cs",
+              "RelativeToolTip": "DependencyInversionPrinciple\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:36:35.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AllClasses.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\InterfaceSegregationPrinciple\\AllClasses.cs",
+              "RelativeDocumentMoniker": "InterfaceSegregationPrinciple\\AllClasses.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\InterfaceSegregationPrinciple\\AllClasses.cs",
+              "RelativeToolTip": "InterfaceSegregationPrinciple\\AllClasses.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T10:41:54.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\LiskovSubstit\\Account.cs",
+              "RelativeDocumentMoniker": "LiskovSubstit\\Account.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\LiskovSubstit\\Account.cs",
+              "RelativeToolTip": "LiskovSubstit\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:03:57.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SingleResponsibilityPrinciple\\Program.cs",
+              "RelativeDocumentMoniker": "SingleResponsibilityPrinciple\\Program.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SingleResponsibilityPrinciple\\Program.cs",
+              "RelativeToolTip": "SingleResponsibilityPrinciple\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:19:50.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AllThreeInterfaces.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\InterfaceSegregationPrinciple\\AllThreeInterfaces.cs",
+              "RelativeDocumentMoniker": "InterfaceSegregationPrinciple\\AllThreeInterfaces.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\InterfaceSegregationPrinciple\\AllThreeInterfaces.cs",
+              "RelativeToolTip": "InterfaceSegregationPrinciple\\AllThreeInterfaces.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T10:32:13.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\LiskovSubstit\\Program.cs",
+              "RelativeDocumentMoniker": "LiskovSubstit\\Program.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\LiskovSubstit\\Program.cs",
+              "RelativeToolTip": "LiskovSubstit\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:03:17.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\OpenClosedPrinciple\\Class1.cs",
+              "RelativeDocumentMoniker": "OpenClosedPrinciple\\Class1.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\OpenClosedPrinciple\\Class1.cs",
+              "RelativeToolTip": "OpenClosedPrinciple\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T06:48:16.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AllClasses.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\LiskovSubstit\\AllClasses.cs",
+              "RelativeDocumentMoniker": "LiskovSubstit\\AllClasses.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\LiskovSubstit\\AllClasses.cs",
+              "RelativeToolTip": "LiskovSubstit\\AllClasses.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:05:23.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SingleResponsibilityPrinciple\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "SingleResponsibilityPrinciple\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SingleResponsibilityPrinciple\\OrderRepository.cs",
+              "RelativeToolTip": "SingleResponsibilityPrinciple\\OrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:38:03.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SingleResponsibilityPrinciple\\OrderProcessor.cs",
+              "RelativeDocumentMoniker": "SingleResponsibilityPrinciple\\OrderProcessor.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SingleResponsibilityPrinciple\\OrderProcessor.cs",
+              "RelativeToolTip": "SingleResponsibilityPrinciple\\OrderProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:42:57.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\InterfaceSegregationPrinciple\\Program.cs",
+              "RelativeDocumentMoniker": "InterfaceSegregationPrinciple\\Program.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\InterfaceSegregationPrinciple\\Program.cs",
+              "RelativeToolTip": "InterfaceSegregationPrinciple\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T10:15:47.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrderCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SingleResponsibilityPrinciple\\OrderCalculator.cs",
+              "RelativeDocumentMoniker": "SingleResponsibilityPrinciple\\OrderCalculator.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SingleResponsibilityPrinciple\\OrderCalculator.cs",
+              "RelativeToolTip": "SingleResponsibilityPrinciple\\OrderCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:36:50.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SingleResponsibilityPrinciple\\EmailService.cs",
+              "RelativeDocumentMoniker": "SingleResponsibilityPrinciple\\EmailService.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SingleResponsibilityPrinciple\\EmailService.cs",
+              "RelativeToolTip": "SingleResponsibilityPrinciple\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:42:00.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "OpenClosedPrinciple",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\OpenClosedPrinciple\\OpenClosedPrinciple.csproj",
+              "RelativeDocumentMoniker": "OpenClosedPrinciple\\OpenClosedPrinciple.csproj",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\OpenClosedPrinciple\\OpenClosedPrinciple.csproj",
+              "RelativeToolTip": "OpenClosedPrinciple\\OpenClosedPrinciple.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-13T10:19:19.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SingleResponsibilityPrinciple",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SingleResponsibilityPrinciple\\SingleResponsibilityPrinciple.csproj",
+              "RelativeDocumentMoniker": "SingleResponsibilityPrinciple\\SingleResponsibilityPrinciple.csproj",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\SingleResponsibilityPrinciple\\SingleResponsibilityPrinciple.csproj",
+              "RelativeToolTip": "SingleResponsibilityPrinciple\\SingleResponsibilityPrinciple.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-13T05:42:40.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\OpenClosedPrinciple\\Program.cs",
+              "RelativeDocumentMoniker": "OpenClosedPrinciple\\Program.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\OpenClosedPrinciple\\Program.cs",
+              "RelativeToolTip": "OpenClosedPrinciple\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T06:44:08.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DiscountService.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\OpenClosedPrinciple\\DiscountService.cs",
+              "RelativeDocumentMoniker": "OpenClosedPrinciple\\DiscountService.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\SolidPrinciplesProject\\OpenClosedPrinciple\\DiscountService.cs",
+              "RelativeToolTip": "OpenClosedPrinciple\\DiscountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T06:58:45.974Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

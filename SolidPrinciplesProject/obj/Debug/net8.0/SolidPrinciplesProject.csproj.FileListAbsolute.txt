@@ -1,0 +1,14 @@
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\SolidPrinciplesProject\bin\Debug\net8.0\SolidPrinciplesProject.exe
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\SolidPrinciplesProject\bin\Debug\net8.0\SolidPrinciplesProject.deps.json
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\SolidPrinciplesProject\bin\Debug\net8.0\SolidPrinciplesProject.runtimeconfig.json
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\SolidPrinciplesProject\bin\Debug\net8.0\SolidPrinciplesProject.dll
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\SolidPrinciplesProject\bin\Debug\net8.0\SolidPrinciplesProject.pdb
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\SolidPrinciplesProject\obj\Debug\net8.0\SolidPrinciplesProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\SolidPrinciplesProject\obj\Debug\net8.0\SolidPrinciplesProject.AssemblyInfoInputs.cache
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\SolidPrinciplesProject\obj\Debug\net8.0\SolidPrinciplesProject.AssemblyInfo.cs
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\SolidPrinciplesProject\obj\Debug\net8.0\SolidPrinciplesProject.csproj.CoreCompileInputs.cache
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\SolidPrinciplesProject\obj\Debug\net8.0\SolidPrinciplesProject.dll
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\SolidPrinciplesProject\obj\Debug\net8.0\refint\SolidPrinciplesProject.dll
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\SolidPrinciplesProject\obj\Debug\net8.0\SolidPrinciplesProject.pdb
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\SolidPrinciplesProject\obj\Debug\net8.0\SolidPrinciplesProject.genruntimeconfig.cache
+C:\Users\Laxmi Bandaru\source\repos\SolidPrinciplesProject\SolidPrinciplesProject\obj\Debug\net8.0\ref\SolidPrinciplesProject.dll
